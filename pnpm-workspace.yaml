@@ -11,25 +11,25 @@ minimumReleaseAgeExclude:
   - "@typescript/typescript-*"
 
 overrides:
-  undici-types: 8.12.3
-  "@graphql-tools/executor-http": 3.5.1
-  "@graphql-tools/executor-graphql-ws": 3.2.0
+  undici-types: 8.14.1
+  "@graphql-tools/executor-http": 3.6.2
+  "@graphql-tools/executor-graphql-ws": 3.2.2
   semver: 7.8.6
 
 catalogs:
   dev:
     oxfmt: 0.75.0
     oxlint: 1.90.0
-    oxlint-tsgolint: 7.0.2005
+    oxlint-tsgolint: 7.0.2009
     publint: 0.3.25
-    tsdown: 0.23.4
+    tsdown: 0.23.8
     typescript: 7.0.2
 
   graphql:
     "@graphql-codegen/add": 8.0.0
     "@graphql-codegen/cli": 8.0.0
     "@graphql-codegen/typescript": 7.0.1
-    graphql: 17.0.2
+    graphql: 17.1.0
     graphql-tag: 2.12.7
 
   peer:
@@ -37,4 +37,4 @@ catalogs:
     graphql-tag: ">=2.12.7"
 
   types:
-    "@types/node": 26.6.6
+    "@types/node": 26.6.11
